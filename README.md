@@ -12,7 +12,9 @@
 
 ## About
 
-- I build and maintain **Home Assistant custom integrations**, mostly for Austria: smart meters, heating, energy tariffs, calendars, alarms and more.
+- I build and maintain **Home Assistant custom integrations**, mostly for:
+  - smart meters, heating, energy tariffs,
+  - calendars, alarms and more.
 - My projects focus on **local-first control**, **Modbus TCP**, and clean, Marketplace-ready packaging.
 - Every project below is released, versioned, and open for issues and pull requests.
 
