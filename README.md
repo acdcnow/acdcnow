@@ -6,7 +6,7 @@
 
 [![Followers](https://img.shields.io/github/followers/acdcnow?label=Followers&style=for-the-badge&logo=github&color=1f6feb)](https://github.com/acdcnow?tab=followers)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-custom%20integrations-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
-[![Marketplace](https://img.shields.io/badge/Marketplace-custom%20repositories-41BDF5?style=for-the-badge)](https://hacs.xyz/)
+[![Marketplace](https://img.shields.io/badge/Marketplace-custom%20repositories-41BDF5?style=for-the-badge)](https://www.home-assistant.io/integrations/marketplace/)
 
 </div>
 
