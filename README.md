@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Markus 👋
+# Hi, I'm ACDCNOW 👋
 
 **I build Home Assistant integrations for Austrian energy, heating & smart-home gear.**
 
