@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm ACDCNOW 👋
+# Hi, I'm ACDCNOW
 
 **I build Home Assistant integrations for Austrian energy, heating & smart-home gear.**
 
@@ -10,15 +10,15 @@
 
 </div>
 
-## 👋 About me
+## About
 
-- 🏠 I build and maintain **Home Assistant custom integrations**, mostly for Austria: smart meters, heating, energy tariffs, calendars, alarms and more.
-- ⚡ My projects focus on **local-first control**, **Modbus TCP**, and clean, HACS-ready packaging.
-- 🚀 Every project below is released, versioned, and open for issues and pull requests.
+- I build and maintain **Home Assistant custom integrations**, mostly for Austria: smart meters, heating, energy tariffs, calendars, alarms and more.
+- My projects focus on **local-first control**, **Modbus TCP**, and clean, HACS-ready packaging.
+- Every project below is released, versioned, and open for issues and pull requests.
 
-## 📦 Projects I work on
+## Projects
 
-| Project | What it does | Latest | ⭐ | Issues | PRs |
+| Project | What it does | Latest | Stars | Issues | PRs |
 |:--|:--|:-:|:-:|:-:|:-:|
 | **[Timetree-Import-for-Home-Assistant](https://github.com/acdcnow/Timetree-Import-for-Home-Assistant)** | TimeTree calendars in Home Assistant (unofficial app API) | [![release](https://img.shields.io/github/v/release/acdcnow/Timetree-Import-for-Home-Assistant?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Timetree-Import-for-Home-Assistant/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Timetree-Import-for-Home-Assistant?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Timetree-Import-for-Home-Assistant/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Timetree-Import-for-Home-Assistant?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Timetree-Import-for-Home-Assistant/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Timetree-Import-for-Home-Assistant?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Timetree-Import-for-Home-Assistant/pulls) |
 | **[Danfoss-ECL-310-for-Home-Assistant](https://github.com/acdcnow/Danfoss-ECL-310-for-Home-Assistant)** | Danfoss ECL Comfort 310 heating controllers over Modbus TCP | [![release](https://img.shields.io/github/v/release/acdcnow/Danfoss-ECL-310-for-Home-Assistant?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Danfoss-ECL-310-for-Home-Assistant/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Danfoss-ECL-310-for-Home-Assistant?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Danfoss-ECL-310-for-Home-Assistant/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Danfoss-ECL-310-for-Home-Assistant?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Danfoss-ECL-310-for-Home-Assistant/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Danfoss-ECL-310-for-Home-Assistant?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Danfoss-ECL-310-for-Home-Assistant/pulls) |
@@ -33,9 +33,9 @@
 | **[HA-Adv-Enigma2](https://github.com/acdcnow/HA-Adv-Enigma2)** | Enigma2 / OpenWebif receivers, HACS-ready | [![release](https://img.shields.io/github/v/release/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA-Adv-Enigma2/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA-Adv-Enigma2/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA-Adv-Enigma2/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA-Adv-Enigma2/pulls) |
 | **[HA_audi_connect](https://github.com/acdcnow/HA_audi_connect)** | Audi Connect for PEV/BEV vehicles (maintained fork) | [![release](https://img.shields.io/github/v/release/acdcnow/HA_audi_connect?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA_audi_connect/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA_audi_connect?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA_audi_connect/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA_audi_connect?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA_audi_connect/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA_audi_connect?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA_audi_connect/pulls) |
 
-## 📊 GitHub in numbers
+## GitHub in numbers
 
-> These badges refresh themselves: every visitor's browser loads the current values, and the totals are recomputed by GitHub Actions every 30 minutes.
+> All values are fetched live from GitHub on page view. Aggregate totals are refreshed automatically every 30 minutes.
 
 [![Total stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Facdcnow%2Facdcnow%2Fmain%2Fstats%2Fstats.json&query=$.total_stars&label=Total%20stars&style=for-the-badge&logo=github&color=e3b341)](https://github.com/acdcnow?tab=repositories&sort=stargazers)
 [![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Facdcnow%2Facdcnow%2Fmain%2Fstats%2Fstats.json&query=$.followers&label=Followers&style=for-the-badge&logo=github&color=1f6feb)](https://github.com/acdcnow?tab=followers)
@@ -49,7 +49,7 @@
 
 <sub>Stats last changed: ![updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Facdcnow%2Facdcnow%2Fmain%2Fstats%2Fstats.json&query=$.updated&label=&color=30363d)</sub>
 
-## 🚀 Install in Home Assistant (HACS)
+## Installation in Home Assistant (HACS)
 
 1. Open **HACS → Integrations**, click the **⋮** menu and choose **Custom repositories**.
 2. Paste the repository URL of the integration you want and select **Integration** as the category.
@@ -66,5 +66,5 @@ Copy the `custom_components/<domain>` folder from the repository into your Home 
 ---
 
 <div align="center">
-<sub>⭐ If one of my projects helps you, a star means a lot — issues and pull requests are always welcome.</sub>
+<sub>If one of my projects helps you, a star means a lot. Issues and pull requests are always welcome.</sub>
 </div>
