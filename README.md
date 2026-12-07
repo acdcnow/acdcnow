@@ -6,14 +6,14 @@
 
 [![Followers](https://img.shields.io/github/followers/acdcnow?label=Followers&style=for-the-badge&logo=github&color=1f6feb)](https://github.com/acdcnow?tab=followers)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-custom%20integrations-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
-[![HACS](https://img.shields.io/badge/HACS-custom%20repositories-41BDF5?style=for-the-badge)](https://hacs.xyz/)
+[![Marketplace](https://img.shields.io/badge/Marketplace-custom%20repositories-41BDF5?style=for-the-badge)](https://hacs.xyz/)
 
 </div>
 
 ## About
 
 - I build and maintain **Home Assistant custom integrations**, mostly for Austria: smart meters, heating, energy tariffs, calendars, alarms and more.
-- My projects focus on **local-first control**, **Modbus TCP**, and clean, HACS-ready packaging.
+- My projects focus on **local-first control**, **Modbus TCP**, and clean, Marketplace-ready packaging.
 - Every project below is released, versioned, and open for issues and pull requests.
 
 ## Projects
@@ -30,7 +30,7 @@
 | **[EControl-Tarifkalkulator-for-Home-Assistant](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant)** | E-Control tariff calculator: cheapest electricity & gas offers | [![release](https://img.shields.io/github/v/release/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-Assistant/pulls) |
 | **[Crow-AAP-Alarm-System-for-Home-Assistant](https://github.com/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant)** | Crow Runner 8/16 alarm system via IP module, config-flow fork | [![release](https://img.shields.io/github/v/release/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Crow-AAP-Alarm-System-for-Home-Assistant/pulls) |
 | **[Nuki_Lock](https://github.com/acdcnow/Nuki_Lock)** | Advanced Nuki lock control: Bridge + Web API, push updates | [![release](https://img.shields.io/github/v/release/acdcnow/Nuki_Lock?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Nuki_Lock/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Nuki_Lock?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Nuki_Lock/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Nuki_Lock?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Nuki_Lock/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Nuki_Lock?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Nuki_Lock/pulls) |
-| **[HA-Adv-Enigma2](https://github.com/acdcnow/HA-Adv-Enigma2)** | Enigma2 / OpenWebif receivers, HACS-ready | [![release](https://img.shields.io/github/v/release/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA-Adv-Enigma2/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA-Adv-Enigma2/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA-Adv-Enigma2/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA-Adv-Enigma2/pulls) |
+| **[HA-Adv-Enigma2](https://github.com/acdcnow/HA-Adv-Enigma2)** | Enigma2 / OpenWebif receivers, Marketplace-ready | [![release](https://img.shields.io/github/v/release/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA-Adv-Enigma2/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA-Adv-Enigma2/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA-Adv-Enigma2/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA-Adv-Enigma2/pulls) |
 | **[HA_audi_connect](https://github.com/acdcnow/HA_audi_connect)** | Audi Connect for PEV/BEV vehicles (maintained fork) | [![release](https://img.shields.io/github/v/release/acdcnow/HA_audi_connect?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA_audi_connect/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA_audi_connect?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA_audi_connect/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA_audi_connect?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA_audi_connect/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA_audi_connect?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA_audi_connect/pulls) |
 
 ## GitHub in numbers
@@ -49,15 +49,15 @@
 
 <sub>Stats last changed: ![updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Facdcnow%2Facdcnow%2Fmain%2Fstats%2Fstats.json&query=$.updated&label=&color=30363d)</sub>
 
-## Installation in Home Assistant (HACS)
+## Installation in Home Assistant (Marketplace)
 
-1. Open **HACS → Integrations**, click the **⋮** menu and choose **Custom repositories**.
+1. Open **Marketplace → Integrations**, click the **⋮** menu and choose **Custom repositories**.
 2. Paste the repository URL of the integration you want and select **Integration** as the category.
-3. Search for it in HACS, install it, and restart Home Assistant.
+3. Search for it in Marketplace, install it, and restart Home Assistant.
 4. Add the integration under **Settings → Devices & services → Add integration**.
 
 <details>
-<summary>Not using HACS?</summary>
+<summary>Not using Marketplace?</summary>
 
 Copy the `custom_components/<domain>` folder from the repository into your Home Assistant `config/custom_components/` directory and restart Home Assistant.
 
