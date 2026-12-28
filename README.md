@@ -2,7 +2,7 @@
 
 # Hi, I'm ACDCNOW
 
-**I build Home Assistant integrations for Austrian energy, heating & smart-home gear.**
+**I build Home Assistant integrations & cards, plus local-first tools for energy, heating, 3D printing & self-hosting.**
 
 [![Followers](https://img.shields.io/github/followers/acdcnow?label=Followers&style=for-the-badge&logo=github&color=1f6feb)](https://github.com/acdcnow?tab=followers)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-custom%20integrations-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
@@ -12,13 +12,16 @@
 
 ## About
 
-- I build and maintain **Home Assistant custom integrations**, mostly for:
+- I build and maintain **Home Assistant custom integrations and dashboard cards**, mostly for:
   - smart meters, heating, energy tariffs,
-  - calendars, alarms and more.
-- My projects focus on **local-first control**, **Modbus TCP**, and clean, Marketplace-ready packaging.
-- Every project below is released, versioned, and open for issues and pull requests.
+  - calendars, alarms, 3D printers and more.
+- I also publish **self-hosted tools and one-command Debian/Proxmox installers** for local-first apps.
+- My projects focus on **local-first control**, **Modbus TCP**, clean packaging, and straightforward setup.
+- Public projects below are versioned where applicable and open for issues and pull requests.
 
 ## Projects
+
+### Home Assistant
 
 | Project | What it does | Latest | Stars | Issues | PRs |
 |:--|:--|:-:|:-:|:-:|:-:|
@@ -34,6 +37,16 @@
 | **[Nuki_Lock](https://github.com/acdcnow/Nuki_Lock)** | Advanced Nuki lock control: Bridge + Web API, push updates | [![release](https://img.shields.io/github/v/release/acdcnow/Nuki_Lock?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Nuki_Lock/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Nuki_Lock?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Nuki_Lock/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Nuki_Lock?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Nuki_Lock/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Nuki_Lock?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Nuki_Lock/pulls) |
 | **[HA-Adv-Enigma2](https://github.com/acdcnow/HA-Adv-Enigma2)** | Enigma2 / OpenWebif receivers, Marketplace-ready | [![release](https://img.shields.io/github/v/release/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA-Adv-Enigma2/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA-Adv-Enigma2/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA-Adv-Enigma2/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA-Adv-Enigma2?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA-Adv-Enigma2/pulls) |
 | **[HA_audi_connect](https://github.com/acdcnow/HA_audi_connect)** | Audi Connect for PEV/BEV vehicles (maintained fork) | [![release](https://img.shields.io/github/v/release/acdcnow/HA_audi_connect?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/HA_audi_connect/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/HA_audi_connect?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/HA_audi_connect/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/HA_audi_connect?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/HA_audi_connect/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/HA_audi_connect?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/HA_audi_connect/pulls) |
+| **[Anycubic-Home-Assistant](https://github.com/acdcnow/Anycubic-Home-Assistant)** | Anycubic 3D printers via cloud or LAN: filament/ACE, camera & controls (maintained fork) | [![release](https://img.shields.io/github/v/release/acdcnow/Anycubic-Home-Assistant?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/Anycubic-Home-Assistant/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/Anycubic-Home-Assistant?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/Anycubic-Home-Assistant/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/Anycubic-Home-Assistant?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/Anycubic-Home-Assistant/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/Anycubic-Home-Assistant?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/Anycubic-Home-Assistant/pulls) |
+| **[anycubic_card_ha](https://github.com/acdcnow/anycubic_card_ha)** | Anycubic printer dashboard card: classic + Workbench cards (maintained fork) | [![release](https://img.shields.io/github/v/release/acdcnow/anycubic_card_ha?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/anycubic_card_ha/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/anycubic_card_ha?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/anycubic_card_ha/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/anycubic_card_ha?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/anycubic_card_ha/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/anycubic_card_ha?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/anycubic_card_ha/pulls) |
+| **[anycubix_advanced_ha](https://github.com/acdcnow/anycubix_advanced_ha)** | Anycubic Slicer Next-style Workbench dashboard card (source + built JS) | [![release](https://img.shields.io/github/v/release/acdcnow/anycubix_advanced_ha?style=flat-square&label=&color=2ea44f)](https://github.com/acdcnow/anycubix_advanced_ha/releases) | [![stars](https://img.shields.io/github/stars/acdcnow/anycubix_advanced_ha?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/anycubix_advanced_ha/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/anycubix_advanced_ha?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/anycubix_advanced_ha/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/anycubix_advanced_ha?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/anycubix_advanced_ha/pulls) |
+
+### Tools & Self-Hosted
+
+| Project | What it does | Stars | Issues | PRs |
+|:--|:--|:-:|:-:|:-:|
+| **[family-home-install](https://github.com/acdcnow/family-home-install)** | One-command Debian/Proxmox LXC installer for the "Familienplan" family homepage | [![stars](https://img.shields.io/github/stars/acdcnow/family-home-install?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/family-home-install/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/family-home-install?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/family-home-install/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/family-home-install?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/family-home-install/pulls) |
+| **[guestparking-install](https://github.com/acdcnow/guestparking-install)** | One-command Debian/Proxmox LXC installer for the Seepark Vösendorf guest-parking app | [![stars](https://img.shields.io/github/stars/acdcnow/guestparking-install?style=flat-square&label=&color=e3b341)](https://github.com/acdcnow/guestparking-install/stargazers) | [![issues](https://img.shields.io/github/issues/acdcnow/guestparking-install?style=flat-square&label=&color=d73a4a)](https://github.com/acdcnow/guestparking-install/issues) | [![prs](https://img.shields.io/github/issues-pr/acdcnow/guestparking-install?style=flat-square&label=&color=8250df)](https://github.com/acdcnow/guestparking-install/pulls) |
 
 ## GitHub in numbers
 
@@ -52,6 +65,8 @@
 <sub>Stats last changed: ![updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Facdcnow%2Facdcnow%2Fmain%2Fstats%2Fstats.json&query=$.updated&label=&color=30363d)</sub>
 
 ## Installation in Home Assistant (Marketplace)
+
+> These steps apply to the Home Assistant integrations above. Dashboard cards and self-hosted installers include their own HACS/manual or one-command setup in each repository's README.
 
 1. Open **Marketplace → Integrations**, click the **⋮** menu and choose **Custom repositories**.
 2. Paste the repository URL of the integration you want and select **Integration** as the category.
